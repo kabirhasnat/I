@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Hasnath Kabir Fahim</title>
+<meta name="claude:search" content="A professional academic teaching website for a criminal justice PhD student and teaching assistant, with separate tabs for home, about me, teaching philosophy, a full undergraduate research methods syllabus, and an assignment sheet with rubric. It is set like a printed university document, with a light and dark mode switch: white pages, black serif headings, a deep green header and hairline rules. The home tab has a photo of him teaching and an interactive demo of selection bias in a reentry program. Also known as a teaching portfolio or faculty profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal and plain, like a printed course packet from a university press
+   IDEA a bound teaching dossier: tabbed sections, ruled pages, nothing decorative that is not information
+   PICTURE the selection-bias demo from his own reentry lesson, on the home tab
+   COLOUR white paper, near-black ink, NDSU green for structure, gold only for higher-risk dots and due dates
+   TYPE Source Serif 4 for headings and long reading, Libre Franklin for labels and tables
+   LAYOUT green masthead with all tabs visible; one page per tab; phone stacks everything in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101412);--ink:light-dark(#161a18,#e7ebe8);--mut:light-dark(#4f5753,#a9b2ad);--rule:light-dark(#d5dad7,#2b332f);--soft:light-dark(#f4f6f5,#171d1a);--green:#0b4d36;--gold:#f2b705;--duek:light-dark(#6b4e00,#f2c94c);--link:light-dark(#0b4d36,#8cd1ae);--bar:light-dark(#0b4d36,#3e9e74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,"Times New Roman",serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;letter-spacing:-.015em;text-wrap:balance;margin:0;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:23px;margin:34px 0 8px}
+p{margin:0 0 14px;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
+.sans,table,.kv,.nav,button{font-family:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.intro{font-style:italic;color:var(--mut);font-size:18px;margin:14px 0 30px;max-width:62ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+h1:focus,h2:focus{outline:none}
+.sm{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<button class="skip" id="skip" type="button">Skip to content</button>
+
+<style>
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:var(--gold);color:#161a18;border:0;padding:10px 14px;font-size:15px}.skip:focus{left:12px}
+.mast{background:var(--green);color:#fff}
+.mast .wrap{padding:22px max(5vw,16px) 0;display:grid;gap:14px}
+.who{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap}
+.who b{font:700 clamp(21px,2.4vw,26px)/1.2 "Source Serif 4",Georgia,serif}
+.who span{font:15px/1.4 "Libre Franklin",sans-serif;color:#cfe3d9}
+.whor{display:flex;align-items:center;gap:6px 14px}
+@media(max-width:640px){.who{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}.who b{grid-column:1}.whor{display:contents}.whor span{grid-column:1/-1;grid-row:2}.themeb{grid-column:2;grid-row:1;margin-top:-6px}}
+.themeb{display:inline-grid;place-items:center;width:40px;height:40px;padding:0;background:transparent;color:#fff;border:0;border-radius:50%;cursor:pointer;flex:none}
+.themeb:hover{background:#ffffff1a}
+.themeb svg{width:20px;height:20px}
+.tabs{font-family:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-wrap:wrap;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid #ffffff33}
+.tabs a{display:flex;align-items:center;min-height:50px;padding:0 18px;color:#e4efe9;text-decoration:none;font-size:15.5px;font-weight:500;border-bottom:4px solid transparent}
+.tabs li:first-child a{padding-left:0}
+.tabs a:hover{color:#fff;border-bottom-color:#ffffff66}
+.tabs a[aria-current=page]{color:#fff;font-weight:700;border-bottom-color:var(--gold)}
+@media(max-width:640px){.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:0}.tabs li a,.tabs li:first-child a{padding:0 6px;justify-content:center;min-height:46px;font-size:15px;border:1px solid #ffffff2e;margin:-1px 0 0 -1px}.tabs a:hover{border-bottom-color:#ffffff2e}.tabs a[aria-current=page]{background:#ffffff1a;box-shadow:inset 0 -4px 0 var(--gold);border-bottom-color:#ffffff2e}.lg{display:none}.sm{display:inline!important}.mast .wrap{padding-bottom:12px}}
+</style>
+<header class="mast">
+<div class="wrap">
+<div class="who"><b>Md Hasnath Kabir Fahim, M.S.</b><div class="whor"><span>Department of Criminal Justice, North Dakota State University</span><button type="button" id="themeBtn" class="themeb" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode"><svg viewBox="0 0 20 20" aria-hidden="true" id="themeIco"></svg></button></div></div>
+<nav aria-label="Site pages"><ul class="tabs">
+<li><a href="#home">Home</a></li><li><a href="#about">About me</a></li><li><a href="#philosophy"><span class="lg">Teaching philosophy</span><span class="sm">Philosophy</span></a></li><li><a href="#syllabus">Syllabus</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<style>
+.homehead{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start;margin-bottom:36px}
+.homehead figure{margin:0}
+.homehead img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:62% 38%;background:var(--soft)}
+.homehead figcaption{font:13.5px/1.45 "Libre Franklin",sans-serif;color:var(--mut);margin-top:8px}
+@media(max-width:820px){.homehead{grid-template-columns:minmax(0,1fr)}.homehead figure{order:-1}}
+.homehead h1{font-size:clamp(34px,5vw,56px)}
+.homehead p{font-size:19px;max-width:60ch;margin:16px 0 0}
+.demo{border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,48px)}
+.demo h2{font-size:clamp(26px,3vw,34px);font-weight:600}
+.demo p{font-size:16.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px}
+.ctl button{font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ctl button:hover{background:var(--soft)}.ctl button[aria-pressed=true]:hover{background:var(--ink)}
+.verdict{font-size:16.5px;font-weight:600;border-top:1px solid var(--rule);padding-top:12px}
+.fine{font:13.5px/1.45 "Libre Franklin",sans-serif;color:var(--mut)}
+#sim{position:relative;height:300px}#sim svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 6px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:1px solid var(--rule);padding-top:10px;font-family:"Libre Franklin",sans-serif;font-size:14px}
+.nums strong{display:block;font:700 clamp(28px,3.6vw,38px)/1.1 "Source Serif 4",Georgia,serif}
+.toc{list-style:none;padding:0;margin:34px 0 0;border-top:1px solid var(--rule)}
+.toc li{border-bottom:1px solid var(--rule)}
+.toc a{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;padding:16px 0;text-decoration:none;color:var(--ink)}
+.toc a:hover b{text-decoration:underline}
+.toc b{font-size:20px;color:var(--link)}
+.toc span{color:var(--mut)}
+@media(max-width:820px){.demo{grid-template-columns:minmax(0,1fr)}.toc a{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){#sim{height:250px}}
+</style>
+<section class="band page" id="home" aria-labelledby="h-home">
+<div class="wrap">
+<div class="homehead">
+<div>
+<h1 id="h-home">Teaching portfolio</h1>
+<p>I am a PhD student and Graduate Teaching Assistant in Criminal Justice at North Dakota State University, a lawyer of the Supreme Court of Bangladesh, and a former law lecturer. This site holds my teaching philosophy and the materials for a course I designed, CJ 325: Advanced Research Methods in Criminal Justice.</p>
+</div>
+<figure><img src="teaching.jpg" width="1300" height="1291" alt="Md Hasnath Kabir Fahim standing at a lectern, speaking to a class"><figcaption>Leading a session on fraud as white-collar crime in CJ 703.</figcaption></figure>
+</div>
+
+<div class="demo">
+<div>
+<h2 id="dq">Were the groups already different before the program began?</h2>
+<p style="margin-top:14px">This is the question my students return to all semester. Each dot is a person released from prison; gold dots had a higher risk of rearrest before any program started. In this model the reentry program has no effect at all.</p>
+<div class="ctl sans" role="group" aria-label="How people entered the program">
+<button type="button" id="mVol" aria-pressed="true">People volunteer</button><button type="button" id="mRnd" aria-pressed="false">Random assignment</button><button type="button" id="rerun">New sample</button>
+</div>
+<p class="verdict sans" id="verdict" aria-live="polite"></p>
+<p class="fine">Based on my demonstration lesson on a reentry program. Simulated data.</p>
+</div>
+<div class="sans">
+<div id="sim" role="img" aria-label="Program and comparison groups shown as dots coloured by prior risk"><svg id="simsvg"></svg></div>
+<div class="key" style="font-size:14px"><span><i style="background:var(--gold)"></i>Higher prior risk</span><span><i style="background:var(--bg)"></i>Lower prior risk</span></div>
+<div class="nums">
+<div>Program group, expected rearrest<strong id="sP">–</strong><span id="sPr"></span></div>
+<div>Comparison group, expected rearrest<strong id="sC">–</strong><span id="sCr"></span></div>
+</div>
+</div>
+</div>
+
+<ul class="toc sans">
+<li><a href="#about"><b>About me</b><span>Background in law and criminal justice, research interests, and publications.</span></a></li>
+<li><a href="#philosophy"><b>Teaching philosophy</b><span>How I teach, why, and what I would change after my demonstration lesson.</span></a></li>
+<li><a href="#syllabus"><b>Syllabus</b><span>The full CJ 325 syllabus, with grading, schedule, and NDSU required statements.</span></a></li>
+<li><a href="#assignment"><b>Assignment sheet and rubric</b><span>Instructions and 100-point rubric for the Evidence Briefing.</span></a></li>
+</ul>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,64px);align-items:start}
+.lead{font-size:20px;line-height:1.55}
+.side{border-top:3px solid var(--ink);padding-top:16px}
+.mono{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:16px}
+.mono img{width:96px;height:96px;object-fit:cover;display:block;background:var(--soft)}
+.mono b{display:block;font-size:17px}
+.mono span{font-size:14.5px;color:var(--mut)}
+.mono a{overflow-wrap:anywhere;font-size:14.5px}
+.cv{list-style:none;margin:0;padding:0}
+.cv li{display:grid;grid-template-columns:minmax(0,1fr);padding:10px 0;border-bottom:1px solid var(--rule)}
+.cv li span{font-size:13.5px;color:var(--mut)}
+.cv li b{font-size:15.5px;font-weight:600}
+.interests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;padding-left:20px;margin:6px 0 18px}
+.interests li{margin:4px 0}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.interests{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="about" aria-labelledby="h-about" hidden>
+<div class="wrap">
+<h2 id="h-about">About me</h2>
+<p class="intro">Who I am, where my training comes from, and what I research.</p>
+<div class="about">
+<div>
+<p class="lead">I am a PhD student in Criminal Justice at North Dakota State University, where I also work as a Graduate Teaching Assistant. I am a lawyer of the Supreme Court of Bangladesh, and before coming to the United States, I was a lecturer at Chittagong Independent University.</p>
+<p>My education spans criminal law and criminal justice. I hold a Bachelor in Laws and a Master in Laws, a Postgraduate Diploma in Genocide Studies from Bangladesh, and an MS in Criminal Justice from the University of New Haven, Connecticut.</p>
+<h3>Research interests</h3>
+<ul class="interests"><li>Juvenile justice</li><li>The criminalization of AI</li><li>Sex offences</li><li>International crimes</li><li>Islamic penology</li></ul>
+<p>I have published in journals on topics such as preventive detention, juvenile delinquency, human trafficking legislation, and international humanitarian law, and I have presented papers at different conferences.</p>
+<h3>From the courtroom to the classroom</h3>
+<p>Moving between criminal justice systems and classrooms has shaped how I teach. I want students to question evidence, understand how institutions work, and feel that their own experiences count in the classroom.</p>
+</div>
+<aside class="side sans" aria-label="Summary">
+<div class="mono"><img src="portrait.jpg" width="520" height="520" alt="Portrait of Md Hasnath Kabir Fahim"><div><b>Md Hasnath Kabir Fahim, M.S.</b><span>Doctoral Graduate Teaching Assistant, Department of Criminal Justice, NDSU</span><br><a href="mailto:mdhasnathkabir.fahim@ndsu.edu">mdhasnathkabir.fahim@ndsu.edu</a></div></div>
+<ul class="cv" aria-label="Education and positions">
+<li><span>Now, Fargo, North Dakota</span><b>PhD in Criminal Justice (in progress), North Dakota State University</b></li>
+<li><span>Connecticut, USA</span><b>MS in Criminal Justice, University of New Haven</b></li>
+<li><span>Bangladesh</span><b>Lecturer, Chittagong Independent University</b></li>
+<li><span>Bangladesh</span><b>Lawyer, Supreme Court of Bangladesh</b></li>
+<li><span>Bangladesh</span><b>Postgraduate Diploma in Genocide Studies</b></li>
+<li><span>Bangladesh</span><b>Bachelor in Laws and Master in Laws</b></li>
+</ul>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,64px);align-items:start}
+.margin{position:sticky;top:20px;border-top:3px solid var(--ink);padding-top:14px;font-family:"Libre Franklin",sans-serif}
+.margin h4{margin:0 0 10px;font-size:15px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr) 18px minmax(0,1fr);align-items:center;margin-bottom:24px}
+.flow div{border:1.5px solid var(--ink);padding:10px 6px;text-align:center;font-size:13.5px;line-height:1.3;height:100%;display:grid;place-items:center}
+.flow div b{display:block;font-size:15px}
+.flow svg{width:18px;height:12px}
+.sch{list-style:none;padding:0;margin:0}
+.sch li{border-top:1px solid var(--rule);padding:12px 0;font-size:14.5px;color:var(--mut)}
+.sch b{display:block;color:var(--ink);font-size:15.5px}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}.margin{position:static}}
+</style>
+<section class="band page" id="philosophy" aria-labelledby="h-phil" hidden>
+<div class="wrap">
+<h2 id="h-phil">Teaching philosophy</h2>
+<p class="intro">My one-page teaching statement: how I define good teaching, the scholars I draw on, my students, my methods and assessments, and a lesson I would teach differently next time.</p>
+<div class="pgrid">
+<article>
+<h3 style="margin-top:0">How I teach and how students learn</h3>
+<p>I believe students learn best when they actively use ideas, not just receive them. I see learning as something students build by questioning claims, testing them against evidence, and explaining their reasoning to others. Good teaching, to me, means designing experiences where students practice that thinking and get timely feedback. My goal is for students to leave able to use what they learn, not only to recall it.</p>
+<h3>Why I teach this way</h3>
+<p>I am influenced by L. Dee Fink's idea of significant learning, which starts with what students should be able to do and builds assessment and activities to match. I am also influenced by Addy, Dube, Mitchell, and SoRelle's <i>What Inclusive Instructors Do</i>, which treats students' diversity as an asset and makes the instructor responsible for belonging. Both shape how I plan and how I treat my classroom. My own background as a lawyer and law lecturer in Bangladesh taught me that knowing rules is not enough: people must be able to question evidence and justify their conclusions.</p>
+<h3>My students</h3>
+<p>My students are undergraduates in criminal justice, many of whom will work in justice agencies, policy, or further study. They bring different languages, backgrounds, and levels of confidence. Their main challenge in research methods is often fear of the material, and their goal is to read claims about crime and justice critically. I work from the view that their varied experiences make our analysis stronger.</p>
+<h3>My methods</h3>
+<p>I use short, structured active learning. In my demonstration lesson on a reentry program, students first thought alone, then discussed in groups, then wrote a qualified recommendation. The key question was whether the groups were already different before the program began. This helped them see that a lower rearrest rate among participants shows an association, not proof of a cause. When a student asked why equal group sizes and follow-up periods were not enough, I explained how random assignment makes groups comparable on average, while voluntary participation can leave preexisting differences.</p>
+<h3>Inclusion in practice</h3>
+<p>I give time to think before anyone speaks, offer several ways to participate, and avoid asking students to share personal experiences. I plan to wait 3–5 seconds after a question, call on students equitably, and give the purpose, task, and criteria of each activity in writing.</p>
+<h3>Assessment</h3>
+<p>I use low-stakes weekly evidence checks, a briefing for a non-expert reader, and a staged proposal. These show me students' thinking while I can still respond to it, and they match the outcomes I set at the start.</p>
+<h3>My goals</h3>
+<p>I want students to leave with the habit of asking, "What else could explain this result?" and the confidence to say so. I also want to keep improving. After my demonstration I realized that I had taught three scenarios in the time planned for one, so next time I will plan one central case, add an extension for early finishers, collect handouts, and ask students for feedback.</p>
+</article>
+<aside class="margin" aria-label="Notes">
+<h4>Structure of the reentry lesson</h4>
+<div class="flow" aria-label="Think alone, then discuss in groups, then write a qualified recommendation">
+<div><span><b>Think</b>alone</span></div><svg viewBox="0 0 18 12" aria-hidden="true"><path d="M2 6h12M10 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+<div><span><b>Discuss</b>in groups</span></div><svg viewBox="0 0 18 12" aria-hidden="true"><path d="M2 6h12M10 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+<div><span><b>Write</b>a qualified recommendation</span></div>
+</div>
+<h4>Scholars I draw on</h4>
+<ul class="sch">
+<li><b>L. Dee Fink</b>Significant learning: plan from what students should be able to do.</li>
+<li><b>Addy, Dube, Mitchell, and SoRelle</b><i>What Inclusive Instructors Do</i>: diversity as an asset, belonging as the instructor's job.</li>
+</ul>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.paper{max-width:980px}
+.dhead{border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0;margin-bottom:8px}
+.dhead h3{margin:0;font-size:clamp(23px,2.8vw,30px)}
+.dhead p{font:15px/1.5 "Libre Franklin",sans-serif;color:var(--mut);margin:6px 0 0}
+.paper>h3{border-top:1px solid var(--rule);padding-top:22px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:10px 0;font-size:15.5px}
+.kv dt{font-weight:600}.kv dd{margin:0}
+.paper ul,.paper ol{padding-left:22px;max-width:68ch}.paper li{margin:6px 0}
+.q{font-style:italic;font-size:20px;margin:6px 0 16px}
+.glance{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin:8px 0 10px}
+.glance h4{font:600 15px "Libre Franklin",sans-serif;margin:0 0 8px}
+.wbar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--rule);font:14.5px "Libre Franklin",sans-serif}
+.wbar .t{height:14px;background:var(--soft)}
+.wbar .t i{display:block;height:100%;background:var(--bar)}
+.wbar b{text-align:right;font-variant-numeric:tabular-nums}
+.term{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px}
+.term div{height:46px;background:var(--soft);display:flex;align-items:flex-end;justify-content:center;font:600 12.5px "Libre Franklin",sans-serif;padding-bottom:3px}
+.term div.p{background:var(--bar);color:#fff}
+.term div.m{background:var(--gold);color:#161a18}
+.term div.b{background:var(--bg);outline:2px solid var(--gold);outline-offset:-2px}
+.tkey{display:flex;gap:6px 16px;flex-wrap:wrap;font:13.5px "Libre Franklin",sans-serif;color:var(--mut);margin-top:8px}
+.tkey i{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px}
+.desc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+.desc div{border-top:1px solid var(--rule);padding-top:10px}
+.desc b{display:block;font-family:"Libre Franklin",sans-serif;font-size:15.5px;margin-bottom:2px}
+.desc p{font-size:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{border-bottom:2px solid var(--ink);font-weight:700}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+td.due{font-weight:600;color:var(--duek)}
+.grades{display:flex;flex-wrap:wrap;gap:0;list-style:none;padding:0!important;margin:10px 0 16px;border:1px solid var(--rule);font-family:"Libre Franklin",sans-serif;font-size:14.5px}
+.grades li{margin:0!important;padding:8px 14px;border-right:1px solid var(--rule);white-space:nowrap;flex:1 1 auto}
+.grades b{font-size:17px;margin-right:6px}
+@media(max-width:700px){.glance,.desc{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr);gap:0}.kv dd{margin-bottom:8px}}
+@media(max-width:520px){.term{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:600;color:var(--mut);font-size:13.5px}.stack td:empty{display:none}}
+</style>
+<section class="band page" id="syllabus" aria-labelledby="h-syl" hidden>
+<div class="wrap">
+<h2 id="h-syl">Course syllabus</h2>
+<p class="intro">CJ 325 is a course I designed for undergraduate criminal justice majors. The syllabus includes the components NDSU requires on all syllabi, and each objective is tied to the activity that practices it and the work that assesses it.</p>
+<div class="paper">
+<div class="dhead"><h3>CJ 325: Advanced Research Methods in Criminal Justice</h3><p>3 credits, undergraduate. Fall 2027. Meets Monday, 12:00–1:30 PM, Minard Hall.</p></div>
+
+<div class="glance">
+<div><h4>Grade weights</h4><div id="weights"></div></div>
+<div><h4>Major due dates by week</h4><div class="term" id="term" aria-label="Weeks of the semester with major due dates"></div>
+<div class="tkey"><span><i style="background:var(--bar)"></i>Proposal milestone or final</span><span><i style="background:var(--gold)"></i>Midterm or Data Lab</span><span><i style="outline:2px solid var(--gold);outline-offset:-2px"></i>Evidence Briefing</span></div></div>
+</div>
+
+<h3>Instructor and contact information</h3>
+<dl class="kv">
+<dt>Instructor</dt><dd>Md Hasnath Kabir Fahim, M.S.</dd>
+<dt>Email</dt><dd><a href="mailto:mdhasnathkabir.fahim@ndsu.edu" style="overflow-wrap:anywhere">mdhasnathkabir.fahim@ndsu.edu</a></dd>
+<dt>Campus address</dt><dd>Department of Criminal Justice, Minard Hall 134D20, 1210 Albrecht Blvd, PO Box 6050, Fargo, ND 58108-6050</dd>
+<dt>Office hours</dt><dd>Monday to Friday, 10:00 AM to 4:00 PM, by appointment</dd>
+</dl>
+
+<h3>Bulletin description</h3>
+<p>This course provides an overview of the scientific model, the philosophy and goals of science, and a detailed study of qualitative and quantitative methodologies.</p>
+
+<h3>Course description</h3>
+<p>This course teaches you to judge claims about crime and justice, and to produce evidence of your own. You will practice writing research questions, choosing designs, measuring concepts, and analyzing data. Most of all, you will practice deciding what a study can and cannot tell us. One question will come up again and again:</p>
+<p class="q">Were the groups already different before the program began?</p>
+
+<h3>Course objectives</h3>
+<p>By the end of this course, you will be able to:</p>
+<ol>
+<li>Turn a topic into a clear research question and a testable hypothesis.</li>
+<li>Compare experimental, quasi-experimental, survey, and qualitative designs, and explain which fits a given question.</li>
+<li>Identify common threats to a study's conclusions, such as selection bias and poor measurement.</li>
+<li>Run and interpret basic group comparisons using statistical software.</li>
+<li>Write a recommendation that stays within what the evidence supports, separating association from causation.</li>
+<li>Plan a short research proposal in APA style.</li>
+</ol>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Objective</th><th>How we practice it</th><th>How it is assessed</th></tr></thead>
+<tbody id="align"></tbody>
+</table></div>
+
+<h3>Reading materials</h3>
+<ul>
+<li><b>Required text:</b> Bachman, R. D., &amp; Schutt, R. K. <i>The Practice of Research in Criminology and Criminal Justice</i> (SAGE), 8th edition, ISBN 978-1071857793.</li>
+<li><b>Other readings:</b> Short excerpts and program-evaluation summaries posted on Blackboard, each with a one-paragraph reading guide.</li>
+<li><b>Technology:</b> A laptop or desktop, access to SPSS, R or Excel as available through NDSU, and your NDSU email.</li>
+<li><b>Recommended:</b> <i>Publication Manual of the American Psychological Association</i> (7th ed.).</li>
+</ul>
+
+<h3>Evaluation procedures and criteria</h3>
+<div class="scroll"><table>
+<thead><tr><th>Component</th><th class="n">Weight</th></tr></thead>
+<tbody id="evtab"></tbody>
+</table></div>
+<p><b>Grading scale.</b> Your course grade is the weighted total, which may differ from a simple average of your scores.</p>
+<ul class="grades"><li><b>A</b>90–100%</li><li><b>B</b>80–89%</li><li><b>C</b>70–79%</li><li><b>D</b>60–69%</li><li><b>F</b>below 60%</li></ul>
+<div class="desc">
+<div><b>Participation and in-class work (10%)</b><p>You can take part by speaking in discussion, writing during an activity, contributing to a group product, or submitting a brief written response. I do not treat confident speaking as the same thing as understanding. No activity will require you to share personal experiences.</p></div>
+<div><b>Weekly Evidence Checks (15%)</b><p>These are short, low-stakes tasks in which you apply the week's concept to a real claim, news story, or study excerpt. Your two lowest scores are dropped.</p></div>
+<div><b>Evidence Briefing (15%)</b><p>You read a program evaluation and write a two-page briefing for a decision-maker who is not an expert. It must identify the program, the outcome, and the main limitation, and it must make a qualified recommendation. The full assignment sheet and rubric are posted on the Learning Management System, and I will show a model briefing in class in Week 9. (<a href="#assignment">Read the assignment sheet</a>.)</p></div>
+<div><b>Data Lab (10%)</b><p>You analyze a provided dataset, such as a recidivism dataset, compare groups, and explain what the results do and do not show. A worked example is provided.</p></div>
+<div><b>Midterm concept exam (15%)</b><p>This exam asks applied questions on design, measurement, validity, and ethics. It is given in Week 8, well before the Dead Week limits apply.</p></div>
+<div><b>Research Proposal (35%)</b><p>You write a six- to eight-page proposal in stages and revise it after feedback: topic and question (5%), literature review and hypotheses (10%), design and methods (10%), and the final proposal with a short presentation (10%).</p></div>
+</div>
+<p style="margin-top:12px"><b>Purpose, task, and criteria.</b> Each assignment sheet explains why you are doing the work, what exactly to do, and how it will be judged.</p>
+
+<h3>Attendance and course policies</h3>
+<div class="desc">
+<div><b>Attendance</b><p>Attendance is not a separate graded component. Because learning happens in class activities, missing class means missing participation and in-class work. If you must miss class, tell me as early as you can and we will arrange a way to make up the work. See NDSU Policy 333 for attendance responsibilities, including university-sponsored activities.</p></div>
+<div><b>Veterans and servicemembers</b><p>Veterans and student servicemembers with special circumstances or who are activated are encouraged to notify the instructor as soon as possible and are encouraged to provide Activation Orders.</p></div>
+<div><b>Late work</b><p>A deduction of 5% per day. Please contact me before a deadline if you can.</p></div>
+<div><b>Life Happens pass</b><p>You have one pass to submit one assignment up to one week late with no questions asked. Email me with "Life Happens" in the subject line.</p></div>
+<div><b>Communication</b><p>I reply to email within 24–48 hours on weekdays. Please use your NDSU email.</p></div>
+<div><b>Dead Week</b><p>Under NDSU Policy 336, the amount and type of exams and quizzes in the last two weeks of the semester are limited. This course gives no exams in those weeks. The final proposal is due during finals week.</p></div>
+</div>
+
+<h3>Generative AI statement</h3>
+<p>As Artificial Intelligence programs come to market, we are still learning a great deal about their strengths and weaknesses, and how to use them effectively in educational and criminal justice settings. Not all AI programs are built on the same platforms and principles; some are trained for specific purposes, and their use outside that purpose has little utility. As such, you should be aware that material generated by AI programs may be inaccurate, incomplete, or otherwise problematic. While you can use AI for this course to brainstorm and generate ideas, you should be aware of the potential to stifle your own creativity and learning process. To ensure that we are on the same page, you may not submit any work generated by an AI program as your own. This includes copy and pasting AI-generated responses. Any plagiarism or other forms of cheating will be dealt with in accordance with university policies.</p>
+<div class="desc">
+<div><b>Student use</b><p>You may use AI tools to brainstorm, to explain concepts you find hard, and to check grammar. You may not submit AI-generated text, analysis, or citations as your own work, and you may not use AI on the midterm. If you use AI at any stage of an assignment, add a short note saying which tool and what you used it for. Check every claim and source yourself, because AI tools can invent references and misstate statistics. You should be able to explain any work you submit in your own words.</p></div>
+<div><b>Instructor use</b><p>I will not use AI to grade your work or write your feedback. I may use AI tools to help prepare examples or practice materials, and I review that material for accuracy before sharing it.</p></div>
+</div>
+
+<h3>Required statements</h3>
+<div class="desc">
+<div><b>Accessibility</b><p>Any students with disabilities who need accommodations in this course are invited to share these concerns or requests with the instructor and contact the Center for Accessibility and Disability Resources as soon as possible.</p></div>
+<div><b>FERPA</b><p>Your personally identifiable information and educational records as they relate to this course are subject to FERPA.</p></div>
+</div>
+<p style="margin-top:12px"><b>Academic honesty.</b> The academic community is operated on the basis of honesty, integrity, and fair play. NDSU Policy 335: Code of Academic Responsibility and Conduct applies to cases in which cheating, plagiarism, or other academic misconduct have occurred in an instructional context. Students found guilty of academic misconduct are subject to penalties, up to and possibly including suspension and/or expulsion. Student academic misconduct records are maintained by the Office of the Provost. Informational resources about academic honesty for students and instructional staff members can be found at Standards for Academic Honesty &amp; Integrity at NDSU: Student Resources and Standards for Academic Honesty &amp; Integrity at NDSU: Faculty.</p>
+
+<h3>An inclusive classroom</h3>
+<p>I treat the different backgrounds, languages, and experiences you bring as strengths that improve our analysis of justice systems. I leave time to think before calling on anyone, I offer several ways to take part, and I explain the purpose of each activity. If something about the course design makes it harder for you to learn, please tell me so I can adjust.</p>
+<p><i>Campus support: NDSU resources, such as the Writing Center, Counseling Center, and Library.</i></p>
+
+<h3>Course schedule</h3>
+<p><i>The schedule may change with notice.</i></p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Week</th><th>Topic</th><th>Reading</th><th>Due</th></tr></thead>
+<tbody id="sched"></tbody>
+</table></div>
+</div>
+</div>
+</section>
+
+<style>
+.amain{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mock{position:sticky;top:20px;margin:0;border-top:3px solid var(--ink);padding-top:14px;font-family:"Libre Franklin",sans-serif}
+.pg{border:1px solid var(--rule);padding:18px;background:var(--bg)}
+.pg b{display:block;font-size:13.5px;margin-top:12px}
+.pg b:first-child{margin-top:0}
+.ln{height:6px;background:var(--soft);margin:6px 0}
+.mock figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+.steps{padding-left:24px!important}
+.steps>li{margin:12px 0!important;padding-left:4px}
+.steps>li::marker{font-weight:700;font-family:"Libre Franklin",sans-serif}
+.rub td:first-child{font-weight:600;min-width:9em}
+@media(max-width:900px){.amain{grid-template-columns:minmax(0,1fr)}.mock{position:static}}
+</style>
+<section class="band page" id="assignment" aria-labelledby="h-as" hidden>
+<div class="wrap">
+<h2 id="h-as">Assignment sheet and rubric</h2>
+<p class="intro">The full sheet for one major assignment in CJ 325, the Evidence Briefing, with the rubric I grade it against. Students read a program evaluation and explain to a non-expert decision-maker what it does and does not show.</p>
+<div class="paper" style="max-width:none">
+<div class="dhead"><h3>Assignment Sheet: Evidence Briefing</h3><p>CJ 325 Advanced Research Methods in Criminal Justice</p></div>
+<dl class="kv">
+<dt>Worth</dt><dd>15% of your course grade (100 points)</dd>
+<dt>Due</dt><dd>First day of Week 10, 11:59 PM, via Blackboard</dd>
+<dt>Length and format</dt><dd>Two pages, single-spaced, 11–12 pt font, APA-style citations, submitted as a PDF or Word file</dd>
+</dl>
+<div class="amain">
+<div>
+<h3>Purpose</h3>
+<p>A decision-maker, such as a county official or program director, needs to know whether to fund a program. This assignment lets you practice reading a program evaluation and telling that person what the evidence does and does not show. It builds the skill of separating association from causation and writing a recommendation that stays within the data.</p>
+<h3>Your task</h3>
+<p>You will read one program evaluation assigned or approved by me, then write a two-page briefing for a non-expert reader.</p>
+<h3>Step-by-step instructions</h3>
+<ol class="steps">
+<li><b>Choose and read the evaluation.</b> Pick one from the approved list on the Learning Management System or get approval for another. Read the whole summary, including the methods section.</li>
+<li><b>Identify the basics.</b> Write down the program (the intervention), the outcome measured, who took part, and how the comparison group was formed.</li>
+<li><b>Find the main limitation.</b> Ask: <i>Were the groups already different before the program began?</i> Check whether people chose to join, whether the groups were assigned at random, and what else could explain the result.</li>
+<li><b>Check the numbers.</b> Compare the outcome for the program and comparison groups, such as rearrest rates. State the difference accurately.</li>
+<li><b>Write the briefing</b> using these four headings:
+<ul>
+<li><b>Bottom line</b> (2–3 sentences): what the study found and how confident we can be.</li>
+<li><b>What was studied</b> (one short paragraph): the program, outcome, and comparison.</li>
+<li><b>What the evidence can and cannot show</b> (one to two paragraphs): the main limitation and what it means for causation.</li>
+<li><b>Recommendation</b> (one paragraph): a qualified recommendation, such as "continue the program and add a stronger evaluation," that follows from the evidence.</li>
+</ul></li>
+<li><b>Write for a non-expert.</b> Avoid jargon, or define any term you use.</li>
+<li><b>Cite and proofread.</b> Add a short APA reference list (it does not count toward the page limit). Check your numbers and your spelling.</li>
+</ol>
+<h3>Support available</h3>
+<ul>
+<li>A model briefing on a different program will be shown in class in Week 9.</li>
+<li>You may bring a draft to office hours before the deadline.</li>
+<li>If you use AI tools, follow the AI statement in the syllabus and add a short note describing how you used them.</li>
+</ul>
+</div>
+<figure class="mock">
+<div class="pg" aria-hidden="true">
+<b>Bottom line</b><div class="ln"></div><div class="ln" style="width:70%"></div>
+<b>What was studied</b><div class="ln"></div><div class="ln"></div><div class="ln" style="width:55%"></div>
+<b>What the evidence can and cannot show</b><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln" style="width:80%"></div>
+<b>Recommendation</b><div class="ln"></div><div class="ln" style="width:62%"></div>
+</div>
+<figcaption>Layout of a finished briefing under the four required headings.</figcaption>
+</figure>
+</div>
+
+<h3>Rubric (100 points)</h3>
+<div class="scroll"><table class="stack rub">
+<thead><tr><th>Criterion</th><th>Exemplary (90–100%)</th><th>Mastery (80–89%)</th><th>Competent (70–79%)</th><th>Developing (below 70%)</th></tr></thead>
+<tbody id="rubric"></tbody>
+</table></div>
+</div>
+</div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;border-top:3px solid var(--ink);padding-top:18px;font-family:"Libre Franklin",sans-serif}
+.contact b{display:block;margin-bottom:4px}
+.contact p{font-size:16px}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band page" id="contact" aria-labelledby="h-ct" hidden>
+<div class="wrap">
+<h2 id="h-ct">Contact</h2>
+<p class="intro">Please use my NDSU email. I reply within 24–48 hours on weekdays.</p>
+<div class="contact">
+<div><b>Email</b><p><a href="mailto:mdhasnathkabir.fahim@ndsu.edu" style="overflow-wrap:anywhere">mdhasnathkabir.fahim@ndsu.edu</a></p></div>
+<div><b>Office</b><p>Department of Criminal Justice<br>Minard Hall 134D20<br>1210 Albrecht Blvd, PO Box 6050<br>Fargo, ND 58108-6050</p></div>
+<div><b>Office hours</b><p>Monday to Friday, 10:00 AM to 4:00 PM, by appointment</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--rule);font:14px/1.5 "Libre Franklin",sans-serif;color:var(--mut)}
+.foot .wrap{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+.foot a{color:var(--mut)}
+</style>
+<footer class="band foot" style="padding-block:22px">
+<div class="wrap"><span>Md Hasnath Kabir Fahim, Department of Criminal Justice, North Dakota State University</span><a href="mailto:mdhasnathkabir.fahim@ndsu.edu" style="overflow-wrap:anywhere">mdhasnathkabir.fahim@ndsu.edu</a></div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+
+const align=[["1","Topic workshops, question-sharpening activities","Proposal milestone 1"],["2","Case comparisons, design-choice activities","Evidence Briefing, midterm"],["3","Group evidence checks, article discussions","Weekly Evidence Checks, midterm"],["4","Guided data lab","Data Lab"],["5","Writing a qualified recommendation","Evidence Briefing"],["6","Staged writing with feedback","Research Proposal"]];
+$("align").innerHTML=align.map(r=>`<tr><td data-l="Objective"><b>${r[0]}</b></td><td data-l="Practice">${esc(r[1])}</td><td data-l="Assessed by">${esc(r[2])}</td></tr>`).join("");
+
+const ev=[["Participation and in-class work","Participation",10],["Weekly Evidence Checks (best 10 of 12)","Evidence Checks",15],["Evidence Briefing","Evidence Briefing",15],["Data Lab","Data Lab",10],["Midterm concept exam","Midterm exam",15],["Research Proposal (three milestones and final)","Research Proposal",35]];
+$("evtab").innerHTML=ev.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${r[2]}%</td></tr>`).join("")+`<tr class="tot"><td>Total</td><td class="n">${ev.reduce((a,r)=>a+r[2],0)}%</td></tr>`;
+const mx=Math.max(...ev.map(r=>r[2]));
+$("weights").innerHTML=ev.map(r=>`<div class="wbar"><span>${esc(r[1])}</span><span class="t"><i style="width:${r[2]/mx*100}%"></i></span><b>${r[2]}%</b></div>`).join("");
+
+const sch=[[1,"Introduction; what counts as evidence","Bachman & Schutt Ch. 1","Evidence Check 1"],[2,"Theory, research questions, hypotheses","Ch. 2","Evidence Check 2"],[3,"Research ethics","Ch. 3","Evidence Check 3"],[4,"Literature review and critical reading","Ch. 2 (review) and article","Proposal milestone 1"],[5,"Measurement, reliability, and validity","Ch. 4","Evidence Check 4"],[6,"Sampling and generalizability","Ch. 5","Evidence Check 5"],[7,"Causation and the logic of causal order","Ch. 6","Evidence Check 6"],[8,"Review session and midterm concept exam","n/a","Midterm"],[9,"Experimental designs; model Evidence Briefing","Ch. 7","Evidence Check 7"],[10,"Quasi-experiments and selection bias","Program-evaluation summary","Evidence Briefing"],[11,"Evaluation research and reentry programs","Ch. 11","Proposal milestone 2"],[12,"Survey research and missing data","Ch. 8","Evidence Check 8"],[13,"Qualitative and mixed methods","Ch. 9","Proposal milestone 3"],[14,"Data analysis: comparing groups","Course data","Data Lab"],[15,"Writing, presenting, and peer review","n/a","Evidence Check 9"],[16,"Proposal presentations and reflection","n/a","Final proposal (finals week)"]];
+const kind=d=>/proposal/i.test(d)?"p":/Midterm|Data Lab/.test(d)?"m":/Briefing/.test(d)?"b":"";
+$("sched").innerHTML=sch.map(r=>`<tr><td data-l="Week"><b>${r[0]}</b></td><td data-l="Topic">${esc(r[1])}</td><td data-l="Reading">${esc(r[2])}</td><td data-l="Due"${kind(r[3])?' class="due"':""}>${esc(r[3])}</td></tr>`).join("");
+$("term").innerHTML=sch.map(r=>`<div class="${kind(r[3])}" title="Week ${r[0]}: ${esc(r[3])}">${r[0]}</div>`).join("");
+
+const rub=[["Accuracy of evidence summary (25)","Program, outcome, groups, and numbers are all correct and clearly stated","Minor errors that do not change the meaning","Some parts unclear or one significant error","Major errors or missing elements"],["Analysis of limitations (25)","Identifies the main limitation, explains why it matters, and links it to causation","Identifies the main limitation, with limited explanation","Names a limitation but vaguely or generally","Misses the key limitation"],["Recommendation (20)","Qualified, specific, and fully supported by the evidence","Mostly supported; some overreach or vagueness","Generic or partly unsupported","Not supported by the evidence or absent"],["Clarity for a non-expert (15)","Plain language, logical structure, and all four headings used","Clear, with a few unexplained terms","Hard to follow in places","Confusing or off-format"],["Writing and APA citation (15)","Error-free, within length, correct citation","A few minor errors","Several errors or incorrect citation","Frequent errors, over or under length, no citation"]];
+const rh=["Criterion","Exemplary","Mastery","Competent","Developing"];
+$("rubric").innerHTML=rub.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${rh[i]}">${esc(c)}</td>`).join("")}</tr>`).join("");
+
+/* selection-bias demo */
+const N=48;let seed=11,mode="vol",people=[];
+const rnd=()=>{seed=seed*16807%2147483647;return (seed-1)/2147483646};
+const sample=()=>{people=[];for(let i=0;i<N;i++){const risk=.08+rnd()*.84;people.push({risk,u:rnd(),v:rnd()})}};
+const svg=$("simsvg"),box=$("sim");
+const pct=x=>Math.round(x*100)+"%";
+const draw=()=>{
+ const W=box.clientWidth,H=box.clientHeight;if(!W)return;
+ const inP=p=>mode==="vol"?p.u<Math.min(.95,(1-p.risk)**1.5*1.3):p.v<.5;
+ const g=[people.filter(inP),people.filter(p=>!inP(p))];
+ const gap=W<420?10:20,pw=(W-gap)/2,top=30;
+ const most=Math.max(g[0].length,g[1].length,1);let cell=58;
+ while(cell>12&&Math.ceil(most/Math.floor((pw-12)/cell))*cell>H-top-12)cell--;
+ const cols=Math.max(3,Math.floor((pw-12)/cell)),cw=(pw-12)/cols;
+ let s="";
+ ["Program","Comparison"].forEach((lab,k)=>{
+  const x0=k*(pw+gap);
+  s+=`<rect x="${x0+.5}" y=".5" width="${pw-1}" height="${H-1}" fill="none" stroke="var(--rule)"/>`;
+  const txt=pw<300?`${lab}, ${g[k].length}`:`${lab} group, ${g[k].length} people`;
+  s+=`<text x="${x0+10}" y="20" font-size="${pw<200?13:14}" font-weight="700" fill="currentColor">${txt}</text>`;
+  g[k].forEach((p,i)=>{const cx=x0+6+cw*(i%cols)+cw/2,cy=top+cell*Math.floor(i/cols)+cell/2+2;const hi=p.risk>.5;
+   s+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(Math.min(cw,cell)*.34).toFixed(1)}" fill="${hi?"var(--gold)":"var(--bg)"}" stroke="currentColor" stroke-width="1.3"/>`});
+ });
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=s;
+ const rate=a=>a.length?a.reduce((t,p)=>t+p.risk,0)/a.length:0;
+ const hiS=a=>a.length?a.filter(p=>p.risk>.5).length/a.length:0;
+ const rp=rate(g[0]),rc=rate(g[1]);
+ $("sP").textContent=pct(rp);$("sC").textContent=pct(rc);
+ $("sPr").textContent=pct(hiS(g[0]))+" started at higher risk";
+ $("sCr").textContent=pct(hiS(g[1]))+" started at higher risk";
+ const diff=Math.round((rc-rp)*100);
+ $("verdict").textContent=mode==="vol"
+  ?(diff>0?`The program group does ${diff} points better, but the program does nothing. Lower-risk people were more likely to join.`:`No gap this time, but lower-risk people were still more likely to join.`)
+  :`Assigned at random, the groups start out alike on average. The ${Math.abs(diff)}-point gap here is chance.`;
+};
+const setMode=m=>{mode=m;$("mVol").setAttribute("aria-pressed",m==="vol");$("mRnd").setAttribute("aria-pressed",m==="rnd");draw()};
+$("mVol").addEventListener("click",()=>setMode("vol"));
+$("mRnd").addEventListener("click",()=>setMode("rnd"));
+$("rerun").addEventListener("click",()=>{sample();draw()});
+sample();
+const simRO=new ResizeObserver(draw);simRO.observe(box);
+
+/* one page per tab, routed on the hash */
+const pages=["home","about","philosophy","syllabus","assignment","contact"];
+const tabs=[...document.querySelectorAll(".tabs a")];
+let cur=null;
+const route=()=>{
+ const h=location.hash.slice(1),id=pages.includes(h)?h:"home";
+ if(id===cur)return;
+ pages.forEach(p=>{$(p).hidden=p!==id});
+ tabs.forEach(a=>{if(a.getAttribute("href")==="#"+id)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ const t={home:"",about:"About me",philosophy:"Teaching philosophy",syllabus:"Syllabus",assignment:"Assignment",contact:"Contact"}[id];
+ document.title=t?t+" | Md Hasnath Kabir Fahim":"Md Hasnath Kabir Fahim";
+ if(cur!==null){window.scrollTo(0,0);requestAnimationFrame(()=>window.scrollTo(0,0));$("h-"+{home:"home",about:"about",philosophy:"phil",syllabus:"syl",assignment:"as",contact:"ct"}[id]).focus({preventScroll:true})}
+ cur=id;
+};
+document.querySelectorAll("h1[id],h2[id]").forEach(h=>h.setAttribute("tabindex","-1"));
+window.addEventListener("hashchange",route);route();
+$("skip").addEventListener("click",()=>{$("main").focus()});
+
+/* light / dark switch */
+const root=document.documentElement;
+const isDark=()=>root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+const moon='<path d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="currentColor"/>',sun='<circle cx="10" cy="10" r="3.6" fill="currentColor"/><path d="M10 1.5v2.5M10 16v2.5M1.5 10H4M16 10h2.5M4 4l1.8 1.8M14.2 14.2L16 16M4 16l1.8-1.8M14.2 5.8L16 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>';
+const paint=()=>{const d=isDark();$("themeIco").innerHTML=d?sun:moon;$("themeBtn").setAttribute("aria-pressed",String(d));const lab=d?"Switch to light mode":"Switch to dark mode";$("themeBtn").setAttribute("aria-label",lab);$("themeBtn").title=lab};
+try{const t=localStorage.getItem("hkf-theme");if(t==="dark"||t==="light")root.dataset.theme=t}catch(e){}
+$("themeBtn").addEventListener("click",()=>{const t=isDark()?"light":"dark";root.dataset.theme=t;try{localStorage.setItem("hkf-theme",t)}catch(e){}paint();draw()});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paint);
+new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:["data-theme"]});
+paint();
+}
+</script>
+</body>
+</html>
